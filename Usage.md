@@ -12,7 +12,8 @@ $ python compare.py -f /temp/stt/AudioJournals/text2stats
 
 ## Findings
 
-These findings were obtained : 2017-04-04
+These findings were obtained : 2017-04-04  
+
 The current Google Cloud SDK version was: 138.0.0
 
 * Average number of transcript words per minute of audio, IBM : 102.0
