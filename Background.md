@@ -1,15 +1,12 @@
 # Introduction
 
-by Mark Plutowski
-
 I wrote this code to utilize the speech-to-text cloud APIs provided by
-IBM and Google.  This is not intended for commercial use, I don't
-expect to use it for commercial gain myself, frankly I don't see a
+IBM and Google.  This is not intended for commercial use, and frankly I don't see a
 business opportunity here for myself although the reader is welcome to
 apply this code to that aim under the MIT license.
 
 I hope that other individuals or nonprofit organizations who have a similar
-need will find this code useful, and that this use will encourage the
+need will find this code useful, and that this use will encourage
 cloud API providers to improve their support for my use case.
 
 ## Background
@@ -18,26 +15,29 @@ I have accumulated many audio files containing spoken word audio.
 This audio contains valuable data for me and my family, including
 family journals, recordings of talks I've given,
 dictation of stories I've written, health and fitness data.
+
 The story behind the data and how I came to accumulate it is too long
 to address here; however suffice it to say that there is enough of it
 that it became too unwieldy to utilize in its audio form.
+
 I needed to transcribe it to make it accessible. Over the years I
 tried various speech-to-text transcription software.
 I was able to successfully transcribe a small portion of it
 using Dragon Naturally Speaking, and another small portion using the
 speech-to-text capability built into Mac OS. However, neither of these
 was suited to my task.  Neither one provided a means of processing
-batches of audio files.  However in 2016 both IBM and Google made their
-cloud APIs available at compelling price points.  Furthermore, each
-one provided a generous allowance of free processing.  Also, each one
-also offered an attractive trial period that offered an even more
-generous allowance of unlimited free processing time.
-This prompted me to consider each one.
+batches of audio files.  
+
+Then, in 2016 IBM and Google made their
+cloud APIs available at compelling price points and generous trial versions.  
+Furthermore, each one provided a generous monthly allowance of free processing 
+(although IBM is *much* more generous in this regard). 
+This prompted me to give them a try.
 
 It turned out that using each one wasn't exactly trivial.
 While the cloud offerings provide the key functionality lacking by
 commercial off-the-shelf (COTS) software, utilizing it also requires
-some coding effort.
+some coding effort. 
 However, given the amount of data I've accumulated
 the price point and accuracy of results reached the point
 where this coding effort became worthwhile.
