@@ -30,11 +30,8 @@ or consumed too many resources, rendering my laptop unusable for anything else w
 was processing a file.  Neither one provided a means of processing
 batches of audio files. 
 
-Then, in 2016 IBM and Google made their
-cloud APIs available at compelling price points and generous trial versions.  
-Furthermore, each one provided a generous monthly allowance of free processing 
-(although IBM is *much* more generous in this regard). 
-This prompted me to give them a try.
+Then, in 2016 IBM and Google made their cloud APIs available at compelling price points and generous trial versions.  Furthermore, each one provided a generous monthly allowance of free processing 
+(although IBM is *much* more generous in this regard). This prompted me to give them a try.
 
 It turned out that using each one wasn't exactly trivial.
 While the cloud offerings provide the key functionality lacking by
