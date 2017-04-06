@@ -20,7 +20,7 @@ The story behind the data and how I came to accumulate it is too long
 to address here; however suffice it to say that there is enough of it
 that it became too unwieldy to utilize in its audio form.
 
-I needed to transcribe it to make it accessible. Over the years I
+I needed to transcribe it to make it accessible. I
 tried various speech-to-text transcription software.
 I was able to successfully transcribe a small portion of it
 using Dragon Naturally Speaking, and another small portion using the
