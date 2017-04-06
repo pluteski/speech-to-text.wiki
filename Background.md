@@ -40,13 +40,10 @@ a bit of coding effort. However, the price point and accuracy had reached the po
 where this coding effort became worthwhile.
 
 ## What does it do?
-This code locates the audio files that are contained in a folder, 
-submits them to a cloud api, collects and collates the output.  
-The output consists of the transcribed text, as well as associated log data.
+This code locates the audio files that are contained in a folder, submits them to a cloud api, collects and collates the output.  The output consists of the transcribed text, as well as associated log data.
 
 ## Who might find this useful?
-This is suitable for DIY users who have up to thousands of
-audio files. I have tested it on thousands of my own files.
+This is suitable for DIY users who have up to thousands of audio files. I have tested it on thousands of my own files.
 
 The cloud APIs I used are not yet suitable for transcribing
 continuous speech collected using a mobile audio recorder especially
