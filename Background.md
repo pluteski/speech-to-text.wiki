@@ -36,8 +36,7 @@ Then, in 2016 IBM and Google made their cloud APIs available at compelling price
 It turned out that using each one wasn't exactly trivial.
 While the cloud offerings provide the key functionality lacking by
 commercial off-the-shelf (COTS) software, utilizing for my use case required
-a bit of coding effort. However, given the amount of data I've accumulated
-the price point and accuracy of results reached the point
+a bit of coding effort. However, the price point and accuracy had reached the point 
 where this coding effort became worthwhile.
 
 ## What does it do?
