@@ -54,9 +54,9 @@ meeting minutes would still require a substantial amount of additional
 processing. Furthermore, neither of these offerings can as yet
 handle dictation as well as COTS software.  This means that to
 obtain an accurate transcript would require not only correcting
-the transcription errors, but inserting the punctuation even where
-that is provided by dictation.  Furthermore, the ability to handle
-dates and entity names is not (yet) as good as COTS software.
+the transcription errors, but correcting punctuation errors even where
+it is explicitly provided by dictation.  Furthermore, the ability to handle
+dates and entity names is not yet as good as COTS software.
 
 However, while the current accuracy limits the utility, I find it to be
 adequate for indexing my audio files and rudimentary text analysis.
