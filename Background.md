@@ -25,8 +25,10 @@ tried various speech-to-text transcription software.
 I was able to successfully transcribe a small portion of my dataset
 using Dragon Naturally Speaking, and another small portion using the
 speech-to-text capability built into Mac OS. However, neither of these
-was suited to my task.  Neither one provided a means of processing
-batches of audio files.  
+was suited to my task.  They either required too much manual intervention, 
+or consumed too many resources, rendering my laptop unusable for anything else while it 
+was processing a file.  Neither one provided a means of processing
+batches of audio files. 
 
 Then, in 2016 IBM and Google made their
 cloud APIs available at compelling price points and generous trial versions.  
