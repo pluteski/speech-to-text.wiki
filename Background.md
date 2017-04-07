@@ -1,27 +1,22 @@
 # Introduction
 
 I wrote this code to utilize the speech-to-text cloud APIs provided by
-IBM and Google.  This is not intended for commercial use, and frankly I don't see a
-business opportunity here for myself although the reader is welcome to
-apply this code to that aim under the MIT license.
-
-I hope that other individuals or nonprofit organizations who have a similar
-need will find this code useful, and that this use will encourage
-cloud API providers to improve their support for my use case.
+IBM and Google for a personal project.
 
 ## Background
 
-I have accumulated many audio files containing spoken word audio.
+I somehow accumulated numerous audio files containing spoken word recording, 
+including dictation as well as continuous speech. 
 This audio contains valuable data for me and my family, including
 family journals, recordings of talks I've given,
 dictation of stories I've written, health and fitness data.
 
 The story behind the data and how I came to accumulate it is too long
 to address here; however suffice it to say that there is enough of it
-that it became too unwieldy to utilize in its audio form.
+that it became too unwieldy to utilize in its audio form. 
+To make this data more accessible I need to transcribe it. 
 
-I needed to transcribe it to make it accessible. I
-tried various speech-to-text transcription software.
+I tried various speech-to-text transcription software.
 I was able to successfully transcribe a small portion of my dataset
 using Dragon Naturally Speaking, and another small portion using the
 speech-to-text capability built into Mac OS. However, neither of these
