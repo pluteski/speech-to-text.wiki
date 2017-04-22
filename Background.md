@@ -57,11 +57,12 @@ However, while the current accuracy limits the utility, I find it to be
 adequate for indexing my audio files and rudimentary text analysis.
 
 
-## What do I hope to gain by contributing this code?
-These cloud APIs are evolving rapidly. I fully expect them to
-improve to be able to handle low bitrate recordings and background
-noise.  However, as a software developer myself I also expect these
-cloud providers to adapt their product towards their best users.
+## Why contribute this code?
+These cloud APIs are evolving rapidly. I hope that they will improve 
+to be able to handle low bitrate recordings and background noise. 
+I expect these cloud providers to adapt to meet the needs of their best users.
+The more users that apply these cloud apis on use cases similar to mine 
+the more likely that the apis will evolve to serve these use cases.  
 
 ## References
 https://www.wired.com/2016/04/long-form-voice-transcription/
