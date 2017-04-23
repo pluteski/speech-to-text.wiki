@@ -67,8 +67,12 @@ I expect these cloud providers to adapt to meet the needs of their best users.
 The more users that apply these cloud apis on use cases similar to mine 
 the more likely that the apis will evolve to serve these use cases. 
 
-Besides, it just feels good to give back to the software community 
-that has so freely shared so much with me over the many years.
+Besides, it just feels good to give back to a software community 
+that has shared so much and so freely with me and so many others 
+over the past numerous years. 
+
+Can you imagine what the world would be like if all crafts and trades were so 
+freely sharing of their tools as are software developers? 
 
 ## References
 https://www.wired.com/2016/04/long-form-voice-transcription/
