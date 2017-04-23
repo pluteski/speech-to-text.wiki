@@ -2,7 +2,8 @@
 # speech2text.py
 
 #### Basic use case
-$ python speech2text.py -i ~/temp/transcription/2001 -b ~/temp/transcription/ -o=/tmp/transcription/testout/ --verbose
+    $ python speech2text.py -i ~/temp/transcription/2001 -b ~/temp/transcription/ -o=/tmp/transcription/testout/ --verbose
+In the above command:
 * input folder is ~/temp/transcription/2001
 * base folder is ~/temp/transcription
 * output folder is ~/tmp/transcription/testout
@@ -10,12 +11,12 @@ $ python speech2text.py -i ~/temp/transcription/2001 -b ~/temp/transcription/ -o
 
 #### Handling filepaths containing spaces
 
-Reading from flash drive
-$ ls /Volumes/Samsung\ USB/
-$ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/ICD-BP100\ 2002_PARTIAL/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ -o=/tmp/transcription/stt_test2
+Reading from flash drive:
+    $ ls /Volumes/Samsung\ USB/
+    $ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/ICD-BP100\ 2002_PARTIAL/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ -o=/tmp/transcription/stt_test2
 
 Reading from and writing back to flash drive
-$ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/ICD-BP100\ 2002_PARTIAL/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ -o=/Volumes/Samsung\ USB/AudioJournals_TEST/ibm_stt
+    $ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/ICD-BP100\ 2002_PARTIAL/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ -o=/Volumes/Samsung\ USB/AudioJournals_TEST/ibm_stt
 
 ### Command Options
 The -b option allows specifying a prefix of the input filepath
@@ -39,14 +40,14 @@ while properly organizing the output to fit into
 a larger dataset that was processed previously or will be
 processed subsequently, regardless of whether it is done
 in large batches, small batches, or one file at a time.
-$ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/2016_Partial/Family/ /Volumes/Samsung\ USB/AudioJournals_TEST/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ibm_stt
+    $ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/2016_Partial/Family/ /Volumes/Samsung\ USB/AudioJournals_TEST/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ibm_stt
 
 The -s option allows specifying the speech-to-text client filepath,
 overriding the default location.
 
 Following example uses a python executable on the laptop drive
 instead of on the flash drive where the data resides:
-$ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/2016_Partial/Family/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ -o /Volumes/Samsung\ USB/AudioJournals_TEST/ibm_stt -s ~/code/speech-to-text/speech-to-text-websockets-python/sttClient.py
+    $ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/2016_Partial/Family/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ -o /Volumes/Samsung\ USB/AudioJournals_TEST/ibm_stt -s ~/code/speech-to-text/speech-to-text-websockets-python/sttClient.py
 
 The -m option specifies a maximum number of items to be processed.
 This is handy for development, or where you want to avoid overusing
@@ -58,7 +59,7 @@ transcribed successfully.
 
 The following command does max of 10 items, does not overwrite previous results
 
-$ time python speech2text.py
+    $ time python speech2text.py
      -i /Volumes/Samsung\ USB/AudioJournals_TEST/2016_Partial/
      -b /Volumes/Samsung\ USB/AudioJournals_TEST/
      -o /Volumes/Samsung\ USB/AudioJournals_TEST/ibm_stt
@@ -67,13 +68,13 @@ $ time python speech2text.py
      -k
 
 ##### Example IBM runs
-$ time python speech2text.py \
+    $ time python speech2text.py \
     -i /Volumes/Samsung\ USB/AudioJournals/ICD-BP100\ 2003/ \
     -b /Volumes/Samsung\ USB/AudioJournals/ \
     -o /Volumes/Samsung\ USB/AudioJournals/ibm_stt \
     -s ~/code/speech-to-text/speech-to-text-websockets-python/sttClient.py
 
-$ time python speech2text.py \
+    $ time python speech2text.py \
     -i /Volumes/Samsung\ USB/AudioJournals/2009/ \
     -b /Volumes/Samsung\ USB/AudioJournals/ \
     -o /Volumes/Samsung\ USB/AudioJournals/ibm_stt \
@@ -81,14 +82,14 @@ $ time python speech2text.py \
 
 
 ##### Example Google runs
-$ time python /Users/mark/code/speech-to-text/speech2text.py \
+    $ time python /Users/mark/code/speech-to-text/speech2text.py \
     -i ~/temp/transcription/2001/ \
     -b ~/temp/transcription/ \
     -o ~/temp/transcription/google_stt \
     -s ~/temp/gcloud/python-docs-samples/speech/grpc/transcribe_async.py \
     -g -k -m8
 
-$ time python /Users/mark/code/speech-to-text/speech2text.py \
+    $ time python /Users/mark/code/speech-to-text/speech2text.py \
     -i /Volumes/Samsung\ USB/AudioJournals/ICD-BP100\ 2003/ \
     -b /Volumes/Samsung\ USB/AudioJournals/ \
     -o /Volumes/Samsung\ USB/AudioJournals/google_stt \
@@ -105,7 +106,7 @@ This depends on the following output of the following scripts:
 - tally_audio.py
 
 ## Example usage
-$ python compare.py -f /temp/stt/AudioJournals/text2stats
+    $ python compare.py -f /temp/stt/AudioJournals/text2stats
 
 ## Findings
 
