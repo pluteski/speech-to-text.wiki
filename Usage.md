@@ -127,6 +127,6 @@ These findings were obtained : 2017-04-04
 
 It turns out that Google is unable to process many of the audio files because they exceed a size quota. Many other small audio files don't generate a transcript, apparently because the lower quality audio renders Google's API unable to glean any transcript words.
 
-The current Google Cloud SDK version was: 138.0.0.  Since then I have updated the Cloud SDK version to version 143.0.0, and it turns out that the upgraded version did not make an appreciable difference. 
+The Google Cloud SDK version for the results reported above was v.138.0.0.  Since then I have updated the Cloud SDK version to version 143.0.0, and it turns out that the upgraded version did not make an appreciable difference. 
 
 
