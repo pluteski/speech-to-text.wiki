@@ -105,7 +105,7 @@ The following command does max of 10 items, does not overwrite previous results
 
 
 
-# command.py
+# compare.py
 
 ## Prerequisites
 This depends on the following output of the following scripts: 
