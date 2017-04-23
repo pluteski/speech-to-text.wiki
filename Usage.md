@@ -2,6 +2,7 @@
 # speech2text.py
 
 #### Basic use case
+
     $ python speech2text.py -i ~/temp/transcription/2001 -b ~/temp/transcription/ -o=/tmp/transcription/testout/ --verbose
 In the above command:
 * input folder is ~/temp/transcription/2001
@@ -12,10 +13,12 @@ In the above command:
 #### Handling filepaths containing spaces
 
 Reading from flash drive:
+
     $ ls /Volumes/Samsung\ USB/
     $ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/ICD-BP100\ 2002_PARTIAL/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ -o=/tmp/transcription/stt_test2
 
 Reading from and writing back to flash drive
+
     $ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/ICD-BP100\ 2002_PARTIAL/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ -o=/Volumes/Samsung\ USB/AudioJournals_TEST/ibm_stt
 
 ### Command Options
