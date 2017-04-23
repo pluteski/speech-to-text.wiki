@@ -17,7 +17,7 @@ much less the writers cramp one gets before very long from actually applying pen
 The story behind the data and how I came to accumulate it is too long
 to address here; however suffice it to say that there is enough of it
 that it became too unwieldy to utilize in its audio form. 
-To make this data more accessible I need to transcribe it. 
+For this data to be accessible and more useful it needs to be transcribed. 
 
 I tried various speech-to-text transcription software.
 I was able to successfully transcribe a small portion of my dataset
