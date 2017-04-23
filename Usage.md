@@ -43,6 +43,7 @@ while properly organizing the output to fit into
 a larger dataset that was processed previously or will be
 processed subsequently, regardless of whether it is done
 in large batches, small batches, or one file at a time.
+
     $ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/2016_Partial/Family/ /Volumes/Samsung\ USB/AudioJournals_TEST/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ibm_stt
 
 The -s option allows specifying the speech-to-text client filepath,
@@ -50,6 +51,7 @@ overriding the default location.
 
 Following example uses a python executable on the laptop drive
 instead of on the flash drive where the data resides:
+
     $ python speech2text.py -i /Volumes/Samsung\ USB/AudioJournals_TEST/2016_Partial/Family/ -b /Volumes/Samsung\ USB/AudioJournals_TEST/ -o /Volumes/Samsung\ USB/AudioJournals_TEST/ibm_stt -s ~/code/speech-to-text/speech-to-text-websockets-python/sttClient.py
 
 The -m option specifies a maximum number of items to be processed.
@@ -71,6 +73,7 @@ The following command does max of 10 items, does not overwrite previous results
      -k
 
 ##### Example IBM runs
+
     $ time python speech2text.py \
     -i /Volumes/Samsung\ USB/AudioJournals/ICD-BP100\ 2003/ \
     -b /Volumes/Samsung\ USB/AudioJournals/ \
@@ -85,6 +88,7 @@ The following command does max of 10 items, does not overwrite previous results
 
 
 ##### Example Google runs
+
     $ time python /Users/mark/code/speech-to-text/speech2text.py \
     -i ~/temp/transcription/2001/ \
     -b ~/temp/transcription/ \
