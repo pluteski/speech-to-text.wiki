@@ -9,7 +9,10 @@ I somehow accumulated numerous audio files containing spoken word recording,
 including dictation as well as continuous speech. 
 This audio contains valuable data for me and my family, including
 family journals, recordings of talks I've given,
-dictation of stories I've written, health and fitness data.
+dictation of stories I've written, as well as health and fitness data. 
+It turns out to be a very convenient way of collecting such data, 
+especially if one is susceptible to repetitive motion injury from all that typing 
+much less the writers cramp one gets before very long from from actually applying pen to paper. 
 
 The story behind the data and how I came to accumulate it is too long
 to address here; however suffice it to say that there is enough of it
