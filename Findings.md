@@ -6,7 +6,7 @@
 * IBM Transcribed/Processed      7281/7288 (99.9%)
 * Google Transcribed/Processed   3521/7343 (48.0%)
 
-It turned out that Google is unable to process many of the audio files because they exceed a [https://cloud.google.com/speech/limits](size quota of ~80MB). 
+It turned out that Google is unable to process many of the audio files because they exceed a [size quota of ~80MB](https://cloud.google.com/speech/limits).
 
 Many other small audio files don't generate a transcript, apparently because the lower quality audio renders Google's API unable to glean any transcript words. 
 
