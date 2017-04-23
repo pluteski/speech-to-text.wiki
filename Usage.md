@@ -108,7 +108,7 @@ The following command does max of 10 items, does not overwrite previous results
 # compare.py
 
 ## Prerequisites
-This depends on the following output of the following scripts: 
+This depends on the output of the following scripts: 
 - text2stats.py
 - tally_audio.py
 
