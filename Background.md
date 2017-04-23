@@ -63,6 +63,7 @@ to be able to handle low bitrate recordings and background noise.
 I expect these cloud providers to adapt to meet the needs of their best users.
 The more users that apply these cloud apis on use cases similar to mine 
 the more likely that the apis will evolve to serve these use cases. 
+
 And last but not least, it just feels good to give back to the software community 
 that has so freely shared so much with me over the many years.
 
