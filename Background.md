@@ -61,17 +61,11 @@ adequate for indexing my audio files and rudimentary text analysis.
 
 
 ## Why contribute this code?
-These cloud APIs are evolving rapidly. I hope that they will improve 
-to be able to handle low bitrate recordings and background noise. 
-I expect these cloud providers to adapt to meet the needs of their best users. 
-The more users that apply these cloud apis on use cases similar to mine 
-the more likely that the apis will evolve to serve these use cases. 
-
-Besides, it just feels good to give back to a software community 
+It just feels good to give back to a software community 
 that has shared so much and so freely with me and so many others 
 over the past numerous years. 
 
-Can you imagine what the world would be like if all crafts and trades were so 
+Can you imagine a world in which other crafts and trades were as 
 freely sharing of their tools as are software developers? 
 
 ## References
