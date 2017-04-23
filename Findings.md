@@ -1,6 +1,4 @@
-## Findings
-
-These findings were obtained : 2017-04-04  
+## Preliminary 2017-04-04  
 
 * Average number of transcript words per minute of audio, IBM : 102.0
 * Average number of transcript words per minute of audio, Google) : 9.8
