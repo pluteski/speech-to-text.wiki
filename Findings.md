@@ -8,11 +8,15 @@ The following were obtained over a corpus of 7343 audio files in WAV, MP3, and M
 * Average number of transcript words per minute of audio, Google) : 9.8
 * Processing seconds per minute : about the same
 
+Firstly note that Google returned a transcript for only 48% of the files, whereas IBM did for almost all of them. 
+What explains this? 
 It turned out that Google is unable to process many of the audio files because they exceed a [size quota of ~80MB](https://cloud.google.com/speech/limits).
+
+Google also failed to glean any transcript words for many other small audio files for which IBM was able to glean something, albeit possibly containing many errors.
 
 The Google Cloud SDK version for the results reported above was v.138.0.0.  Since then I have updated the Cloud SDK version to version 143.0.0, and it turns out that the upgraded version did not make an appreciable difference. 
 
-Google also failed to glean any transcript words for many other small audio files where IBM was able to glean something, albeit possibly containing many errors. 
+Secondly note how the average number of transcript words per minute of audio processed returned by IBM is 10x that returned by Google.  Of course, it could just be that IBM is just returning loads of gibberish while Google is biding its time waiting until it is absolutely sure, and then nailing it spot on. However, my spot checks don't support this excuse.
 
 IBM Watson has an option to explicitly use its *narrowband* model for low bit rate recordings, which is much more robust at gleaning something usable from noisy recordings. The *broadband* model gives higher accuracy for better quality recordings.  My code tries the *broadband* model first, falling back to the *narrowband* model as necessary.
 
