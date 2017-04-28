@@ -16,8 +16,8 @@ Google also failed to glean any transcript words for many other small audio file
 
 The Google Cloud SDK version for the results reported above was v.138.0.0.  Since then I have updated the Cloud SDK version to version 143.0.0, and it turns out that the upgraded version did not make an appreciable difference. 
 
-Secondly note how the average number of transcript words per minute of audio processed returned by IBM is 10x that returned by Google.  Of course, it could just be that IBM is just returning loads of gibberish while Google is biding its time waiting until it is absolutely sure, and then nailing it spot on. However, my spot checks don't support this excuse.
+Secondly note how the average number of transcript words per minute of audio processed returned by IBM is 10x that returned by Google.  Of course, it could just be that IBM is just returning loads of gibberish while Google is biding its time waiting until it is absolutely sure, and then nailing it spot on. However, my spot checks don't support this explanation.
 
-IBM Watson has an option to explicitly use its *narrowband* model for low bit rate recordings, which is much more robust at gleaning something usable from noisy recordings. The *broadband* model gives higher accuracy for better quality recordings.  My code tries the *broadband* model first, falling back to the *narrowband* model as necessary.
+IBM Watson has an option to explicitly use its *narrowband* model for low bit rate recordings. The narrowband model is much more robust at gleaning something usable from noisy recordings that its *broadband* model, although the broadband model gives better accuracy for higher quality recordings.  My code tries the broadband model first, falling back to the narrowband model as necessary. Unfortunately Google's api doesn't provide an option for handling low-bit noisy audio.
 
 
