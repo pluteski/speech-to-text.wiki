@@ -11,3 +11,7 @@ and IBM generated a transcript for 243 of the 245 (99%). The Bleu scores over th
 
 ![Bleu score deciles](https://github.com/pluteski/speech-to-text/blob/master/images/bleu_score_deciles.png?raw=true)
 
+When measured using Ratcliff-Obershelp similarity,
+Google fares slightly better across the board.
+
+![Ratcliff score deciles](https://github.com/pluteski/speech-to-text/blob/master/images/ratcliff_score_deciles.png?raw=true)
