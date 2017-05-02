@@ -1,6 +1,6 @@
 # Comparison on reference documents.
 
-The first set of scores are over 245 reference documents, for which the
+These comparisons are made over 245 reference documents, for which the
 reference transcript was transcribed using a speech-to-text transcription
 software that was trained to my voice, in a quiet environment,
 using a hand-held medium quality wired microphone,
