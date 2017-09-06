@@ -1,3 +1,7 @@
+## Update: 2017-09-06
+
+Google has released a new version of the API that relaxes the 80MB file limit. I intend to reprocess the files that exceeded this limit as well as others that have accumulated since the previous run.
+
 ## Preliminary 2017-04-04  
 
 The following were obtained over a corpus of 7343 audio files in WAV, MP3, and M4A format. A few hundred were collected using a laptop microphone in a quiet setting but most of them were collected in noisy environments using a mobile audio recorder.
